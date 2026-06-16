@@ -1,0 +1,23 @@
+{
+  "notes": {
+    "Welcome": "Add your notes here."
+  },
+  "color_settings": {
+    "title": "#ffffff",
+    "content": "#e0e0e0"
+  },
+  "font_settings": {
+    "title": {
+      "family": "Cambria",
+      "size": 11,
+      "weight": 400,
+      "italic": false
+    },
+    "content": {
+      "family": "Cambria",
+      "size": 11,
+      "weight": 400,
+      "italic": false
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.exe
+
+# Local runtime data and private backups
+app.log
+app_data.json
+notes.json
+_local_backup/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
